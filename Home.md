@@ -12,7 +12,7 @@
 ***
 ## Dropbox
 + [ ] add existing recipe to 'My Recipes'
-+ [ ] have dropbox authentication and login session
++ [x] have dropbox authentication and login session
 + [ ] created recipes are automatically added to dropbox
 ***
 ## My Recipes
