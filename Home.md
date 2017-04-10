@@ -1,4 +1,4 @@
-# Features  
+# Feature Functionality  
 ## Search
 + [x] basic search
 + [ ] search by ingredient
@@ -8,7 +8,7 @@
 + [x] results list from basic search
 + [ ] results list from search by ingredient
 + [ ] results list from search by restrictions
-+ [+] recipe page with ingredients and instructions
++ [x] recipe page with ingredients and instructions
 ***
 ## Dropbox
 + [ ] add existing recipe to 'My Recipes'
@@ -18,4 +18,9 @@
 ## My Recipes
 + [ ] create functionality
 + [ ] view functionality
++ [ ] edit functionality
 + [ ] delete functionality
+
+## Navigation
++ [ ] can switch between 'My Recipes', search, and create
++ [ ] can navigate back to search-results
