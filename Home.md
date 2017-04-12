@@ -2,7 +2,7 @@
 ## Search
 + [x] basic search
 + [ ] search by ingredient
-+ [ ] search by restrictions 
++ [ ] search by restrictions
 ***
 ## Result List
 + [x] results list from basic search
@@ -11,8 +11,9 @@
 + [x] recipe page with ingredients and instructions
 ***
 ## Dropbox
-+ [ ] add existing recipe to 'My Recipes'
 + [x] have dropbox authentication and login session
++ [x] can download files from dropbox
++ [ ] add existing recipe to 'My Recipes'
 + [ ] created recipes are automatically added to dropbox
 ***
 ## My Recipes
