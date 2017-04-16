@@ -1,27 +1,28 @@
 # Feature Functionality  
 ## Search
 + [x] basic search
-+ [ ] search by ingredient
-+ [ ] search by restrictions
++ [ ] search by ingredient(later feature)
++ [ ] search by restrictions(later feature)
 ***
 ## Result List
 + [x] results list from basic search
-+ [ ] results list from search by ingredient
-+ [ ] results list from search by restrictions
++ [ ] results list from search by ingredient(later feature)
++ [ ] results list from search by restrictions(later feature)
 + [x] recipe page with ingredients and instructions
 ***
 ## Dropbox
 + [x] have dropbox authentication and login session
 + [x] can download files from dropbox
 + [ ] add existing recipe to 'My Recipes'
-+ [ ] created recipes are automatically added to dropbox
++ [x] created recipes are automatically added to dropbox
++ [ ] show logged in when accessToken available
 ***
 ## My Recipes
-+ [ ] create functionality
-+ [ ] view functionality
++ [x] create functionality
++ [x] view functionality
 + [ ] edit functionality
 + [ ] delete functionality
 
 ## Navigation
-+ [ ] can switch between 'My Recipes', search, and create
-+ [ ] can navigate back to search-results
++ [x] can switch between 'My Recipes', search, and create
++ [x] can navigate back to search-results
